@@ -17,6 +17,7 @@ Durante a prototipação, buscamos manter as telas de acordo com a proposta de u
 | 0.1 | 17/12/2026 | Elaboração das interfaces iniciais de acesso, dashboard, contatos, conversas, oportunidades, atividades e configurações. |
 | 0.2 | 18/12/2026 | Inclusão das telas de relatórios e automações com inteligência artificial. |
 | 0.3 | 18/12/2026 | Ampliação dos fluxos de navegação, formulários, recuperação de senha, configurações, perfil e mensagens de confirmação. |
+| 0.4 | 18/12/2026 | Revisão de elemento visual da tela de login. |
 
 A numeração foi atribuída durante a organização do repositório, preservando os arquivos produzidos ao longo da prototipação.
 
@@ -25,6 +26,7 @@ A numeração foi atribuída durante a organização do repositório, preservand
 - [Protótipo — versão 0.1](prototipo-v0.1.pdf)
 - [Protótipo — versão 0.2](prototipo-v0.2.pdf)
 - [Protótipo — versão 0.3](prototipo-v0.3.pdf)
+- [Protótipo — versão 0.4](prototipo-v0.4.pdf)
 
 ## Projeto no Figma
 
