@@ -1,0 +1,55 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="escopo" name="Escopo do produto">
+    <mxGraphModel dx="1559" dy="1030" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="820" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#172b3a;fontSize=25;fontStyle=1;" value="VÉRTICE | Definição do escopo" vertex="1">
+          <mxGeometry height="38" width="1120" x="40" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="users" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#8eaaa1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#172b3a;spacing=12;align=center;fillColor=#edf3f7;strokeColor=#8296a5;" value="&lt;b&gt;USUÁRIOS&lt;/b&gt;&lt;br&gt;Gestores e profissionais comerciais" vertex="1">
+          <mxGeometry height="64" width="440" x="500" y="133" as="geometry" />
+        </mxCell>
+        <mxCell id="scope" parent="1" style="rounded=1;arcSize=4;html=1;fillColor=#f2f8f6;strokeColor=#23816a;strokeWidth=2;dashed=1;dashPattern=8 4;" value="" vertex="1">
+          <mxGeometry height="440" width="880" x="280" y="248" as="geometry" />
+        </mxCell>
+        <mxCell id="scope_title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#172b3a;align=center;fontSize=20;" value="&lt;b&gt;VÉRTICE - CRM com IA&lt;/b&gt;&lt;br&gt;Escopo do sistema" vertex="1">
+          <mxGeometry height="51" width="820" x="310" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="src_title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#172b3a;fontSize=13;fontStyle=1;" value="FONTES EXTERNAS" vertex="1">
+          <mxGeometry height="28" width="205" x="40" y="286" as="geometry" />
+        </mxCell>
+        <mxCell id="src" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#8eaaa1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#172b3a;spacing=12;align=center;fillColor=#edf3f7;strokeColor=#8296a5;fontSize=13;" value="&lt;b&gt;Planilhas e sistemas externos&lt;/b&gt;&lt;br&gt;&lt;br&gt;Dados de clientes, interações, demandas e oportunidades&lt;br&gt;&lt;br&gt;CSV como dados iniciais" vertex="1">
+          <mxGeometry height="174" width="205" x="40" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="import" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#8eaaa1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#172b3a;spacing=12;" value="&lt;b&gt;04 · Importação de dados&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#526579&quot;&gt;Receber, validar e organizar registros externos&lt;/font&gt;" vertex="1">
+          <mxGeometry height="85" width="400" x="310" y="328" as="geometry" />
+        </mxCell>
+        <mxCell id="access" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#8eaaa1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#172b3a;spacing=12;" value="&lt;b&gt;01 · Gestão de acesso&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#526579&quot;&gt;Autenticação, usuários e permissões&lt;/font&gt;" vertex="1">
+          <mxGeometry height="85" width="400" x="730" y="328" as="geometry" />
+        </mxCell>
+        <mxCell id="clients" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#8eaaa1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#172b3a;spacing=12;" value="&lt;b&gt;02 · Gestão de clientes&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#526579&quot;&gt;Cadastro, consulta e histórico de relacionamento&lt;/font&gt;" vertex="1">
+          <mxGeometry height="85" width="400" x="310" y="433" as="geometry" />
+        </mxCell>
+        <mxCell id="pipeline" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#8eaaa1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#172b3a;spacing=12;" value="&lt;b&gt;03 · Funil comercial&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#526579&quot;&gt;Acompanhar oportunidades e seus estágios&lt;/font&gt;" vertex="1">
+          <mxGeometry height="85" width="400" x="730" y="433" as="geometry" />
+        </mxCell>
+        <mxCell id="dashboard" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#8eaaa1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#172b3a;spacing=12;" value="&lt;b&gt;05 · Dashboard analítico&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#526579&quot;&gt;Consultar indicadores comerciais&lt;/font&gt;" vertex="1">
+          <mxGeometry height="85" width="400" x="310" y="538" as="geometry" />
+        </mxCell>
+        <mxCell id="ai" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#8eaaa1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#172b3a;spacing=12;" value="&lt;b&gt;06 · Inteligência artificial&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#526579&quot;&gt;Gerar insights fundamentados nos dados, com revisão humana&lt;/font&gt;" vertex="1">
+          <mxGeometry height="85" width="400" x="730" y="538" as="geometry" />
+        </mxCell>
+        <mxCell id="outcome" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#8eaaa1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#172b3a;spacing=12;align=center;fillColor=#deeee8;strokeColor=none;fontSize=13;spacing=4;" value="&lt;b&gt;Resultado:&lt;/b&gt; informações úteis para apoiar decisões de relacionamento e comerciais." vertex="1">
+          <mxGeometry height="34" width="820" x="310" y="638" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="users" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#64748b;strokeWidth=1.5;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="scope" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="src" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#64748b;strokeWidth=1.5;endArrow=block;endFill=1;exitX=1;exitY=0.25;entryX=0.001;entryY=0.478;entryDx=0;entryDy=0;entryPerimeter=0;" target="import" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
