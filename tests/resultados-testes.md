@@ -37,6 +37,8 @@ As versões foram preservadas no repositório para permitir o acompanhamento da 
 
 Os protótipos permitiram identificar a representação visual dos principais fluxos planejados para o Vértice.
 
+Executamos os cinco roteiros de testes no protótipo interativo do Vértice, verificando a navegação entre as interfaces e o comportamento dos elementos configurados no Figma. Os resultados obtidos corresponderam ao comportamento esperado nos roteiros. O protótipo permanece disponível para consulta e reprodução dos testes por meio do link do projeto no Figma.
+
 Os roteiros estabelecidos nesta etapa serão utilizados como referência para a continuidade da validação e para a elaboração dos testes funcionais durante o PFC II.
 
 ## 5. Referências
