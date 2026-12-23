@@ -1,0 +1,104 @@
+<mxfile host="app.diagrams.net" compressed="false">
+  <diagram id="vertice-arch-v01" name="Arquitetura lógica">
+    <mxGraphModel dx="1875" dy="1239" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="backend" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#64748B;strokeWidth=2;fontColor=#172C43;fontSize=19;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;align=left;verticalAlign=top;spacingTop=8;spacingLeft=12;" value="&lt;b&gt;BACKEND • PHP / Laravel&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 14px;&quot; color=&quot;#52677D&quot;&gt;Monólito modular - uma aplicação, módulos com responsabilidades separadas&lt;/font&gt;" vertex="1">
+          <mxGeometry height="500" width="1240" x="247" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="domain" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;fillColor=#F0FDF4;strokeColor=#68A78B;strokeWidth=2;fontColor=#172C43;fontSize=19;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;align=left;verticalAlign=top;spacingTop=8;spacingLeft=12;" value="&lt;b&gt;Camada de regras de negócio e serviços&lt;/b&gt;" vertex="1">
+          <mxGeometry height="175" width="1150" x="292" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="heading" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#FFFFFF;strokeWidth=2;fontColor=#172C43;fontSize=27;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;strokeColor=none;fillColor=none;rounded=0;align=left;verticalAlign=top;spacingTop=8;spacingLeft=12;" value="&lt;b&gt;VÉRTICE | Arquitetura lógica v0.1&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 14px;&quot; color=&quot;#52677D&quot;&gt;PFC I - Proposta de monólito modular - Comunicação e responsabilidades&lt;/font&gt;" vertex="1">
+          <mxGeometry height="62" width="1504" x="48" y="22" as="geometry" />
+        </mxCell>
+        <mxCell id="actor" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#94A3B8;strokeWidth=2;fontColor=#172C43;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;b&gt;Usuários do Vértice&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 14px;&quot; color=&quot;#52677D&quot;&gt;Gestão e operação comercial&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="400" x="667" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="front" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;fillColor=#E8F2FF;strokeColor=#4381BD;strokeWidth=2;fontColor=#172C43;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;b&gt;Camada de apresentação&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 14px;&quot; color=&quot;#52677D&quot;&gt;React + TypeScript | Vite&lt;br&gt;Interfaces, formulários, dashboard e sessão&lt;/font&gt;" vertex="1">
+          <mxGeometry height="100" width="600" x="567" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="api" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;fillColor=#E8F2FF;strokeColor=#4381BD;strokeWidth=2;fontColor=#172C43;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;b&gt;Camada de entrada e aplicação&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 14px;&quot; color=&quot;#52677D&quot;&gt;API REST | Controllers | autenticação, autorização, validação e contexto da empresa&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="1000" x="367" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="access" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#68A78B;strokeWidth=2;fontColor=#172C43;fontSize=15;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;b&gt;Acesso&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 12px;&quot; color=&quot;#52677D&quot;&gt;Empresas, usuários&lt;br&gt;e permissões&lt;/font&gt;" vertex="1">
+          <mxGeometry height="107" width="177" x="310" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="crm" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#68A78B;strokeWidth=2;fontColor=#172C43;fontSize=15;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;b&gt;Relacionamento&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 12px;&quot; color=&quot;#52677D&quot;&gt;Clientes, interações&lt;br&gt;e atividades&lt;/font&gt;" vertex="1">
+          <mxGeometry height="107" width="177" x="497" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="funnel" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#68A78B;strokeWidth=2;fontColor=#172C43;fontSize=15;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;b&gt;Funil comercial&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 12px;&quot; color=&quot;#52677D&quot;&gt;Oportunidades&lt;br&gt;e etapas&lt;/font&gt;" vertex="1">
+          <mxGeometry height="107" width="177" x="684" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="import" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#68A78B;strokeWidth=2;fontColor=#172C43;fontSize=15;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;b&gt;Importação&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 12px;&quot; color=&quot;#52677D&quot;&gt;CSV, mapeamento&lt;br&gt;e validação&lt;/font&gt;" vertex="1">
+          <mxGeometry height="107" width="177" x="871" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="dash" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#68A78B;strokeWidth=2;fontColor=#172C43;fontSize=15;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;b&gt;Indicadores&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 12px;&quot; color=&quot;#52677D&quot;&gt;Consultas e cálculos&lt;br&gt;determinísticos&lt;/font&gt;" vertex="1">
+          <mxGeometry height="107" width="177" x="1058" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="ai" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#68A78B;strokeWidth=2;fontColor=#172C43;fontSize=15;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;b&gt;IA e automações&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 12px;&quot; color=&quot;#52677D&quot;&gt;Contexto, análise&lt;br&gt;e revisão humana&lt;/font&gt;" vertex="1">
+          <mxGeometry height="107" width="177" x="1245" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="persist" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;fillColor=#F2EEFF;strokeColor=#8C78BD;strokeWidth=2;fontColor=#172C43;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;b&gt;Camada de persistência&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 14px;&quot; color=&quot;#52677D&quot;&gt;Eloquent ORM | consultas e transações por empresa&lt;/font&gt;" vertex="1">
+          <mxGeometry height="59" width="700" x="317" y="746" as="geometry" />
+        </mxCell>
+        <mxCell id="jobs" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;fillColor=#FFF5E6;strokeColor=#C99545;strokeWidth=2;fontColor=#172C43;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;b&gt;Filas e workers Laravel&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 14px;&quot; color=&quot;#52677D&quot;&gt;Importações e análises assíncronas&lt;/font&gt;" vertex="1">
+          <mxGeometry height="59" width="350" x="1067" y="746" as="geometry" />
+        </mxCell>
+        <mxCell id="csv" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;fillColor=#FFF5E6;strokeColor=#C99545;strokeWidth=2;fontColor=#172C43;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;b&gt;Fonte externa&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 14px;&quot; color=&quot;#52677D&quot;&gt;Arquivo CSV enviado pelo usuário&lt;/font&gt;" vertex="1">
+          <mxGeometry height="83" width="360" x="93" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="db" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;fillColor=#F2EEFF;strokeColor=#8C78BD;strokeWidth=2;fontColor=#172C43;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;b&gt;PostgreSQL&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 14px;&quot; color=&quot;#52677D&quot;&gt;Dados relacionais, chaves e restrições de integridade&lt;br&gt;Isolamento por empresa e histórico de importações&lt;/font&gt;" vertex="1">
+          <mxGeometry height="105" width="600" x="367" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="provider" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;fillColor=#FFF5E6;strokeColor=#C99545;strokeWidth=2;fontColor=#172C43;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;b&gt;API da OpenAI&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 14px;&quot; color=&quot;#52677D&quot;&gt;Contexto mínimo necessário&lt;br&gt;Resposta estruturada para validação&lt;/font&gt;" vertex="1">
+          <mxGeometry height="105" width="420" x="1067" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="note" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#FFFFFF;strokeWidth=2;fontColor=#172C43;fontSize=14;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;strokeColor=none;fillColor=none;rounded=0;" value="Segurança: autorização no backend, isolamento multiempresa, credenciais fora do frontend e revisão humana dos insights." vertex="1">
+          <mxGeometry height="40" width="1504" x="48" y="1038" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="actor" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#52677D;strokeWidth=2;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1.0;entryX=0.5;entryY=0.0;startArrow=block;startFill=1;" target="front" value="Navegação">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="75" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="csv" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#52677D;strokeWidth=2;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.4939759036144578;entryX=0.0;entryY=0.51;" target="front" value="Upload">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="front" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#52677D;strokeWidth=2;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1.0;entryX=0.5;entryY=0.0;startArrow=block;startFill=1;" target="api" value="HTTPS / JSON">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="75" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="api" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#52677D;strokeWidth=2;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1.0;entryX=0.5;entryY=0.0;" target="domain" value="Orquestração">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="75" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="domain" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#52677D;strokeWidth=2;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=0.32608695652173914;exitY=1.0;entryX=0.5;entryY=0.0;startArrow=block;startFill=1;" target="persist" value="Dados">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="75" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="domain" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#52677D;strokeWidth=2;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=0.8260869565217391;exitY=1.0;entryX=0.5;entryY=0.0;startArrow=block;startFill=1;" target="jobs" value="Tarefas">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="75" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="persist" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#52677D;strokeWidth=2;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1.0;entryX=0.5;entryY=0.0;startArrow=block;startFill=1;" target="db" value="SQL / transações">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="75" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="jobs" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#52677D;strokeWidth=2;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1.0;entryX=0.4166666666666667;entryY=0.0;startArrow=block;startFill=1;" target="provider" value="HTTPS / JSON">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="75" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
