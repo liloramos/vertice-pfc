@@ -90,6 +90,16 @@ Também documentamos o caso de uso de cadastro de oportunidade comercial, repres
 
 - [Fluxogramas e caso de uso](fluxogramas-caso-de-uso-v0.1.pdf)
 
+### Diagrama geral de casos de uso
+
+Complementamos a modelagem com um diagrama geral de casos de uso,
+relacionando os perfis de usuários às funcionalidades e aos
+requisitos do Vértice.
+
+![Diagrama geral de casos de uso](casos-de-uso-v0.1.png)
+
+- [Diagrama editável](casos-de-uso-v0.1.drawio)
+
 ## 7. Histórico de versões
 
 | Versão | Data | Descrição |
