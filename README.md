@@ -48,6 +48,9 @@ Utilizamos o Figma para os protótipos, o Draw.io para os diagramas, o Postman e
 - [Modelagem, fluxogramas e caso de uso](docs/modelagem/)
 - [Arquitetura e decisões tecnológicas](docs/arquitetura/)
 - [Análise de reaproveitamento](docs/reaproveitamento/)
+- [Histórico do desenvolvimento](docs/relatorios/historico-desenvolvimento.md)
+- [Cronograma](docs/relatorios/cronograma.md)
+- [Registro de acompanhamento](docs/versoes-diarias/)
 
 ## Testes
 
