@@ -2,7 +2,7 @@
 
 **Projeto:** Vértice  
 **Etapa:** PFC I  
-**Responsável pela modelagem:** Murilo César Ramos Melo  
+**Responsável pela modelagem:** Murilo César Ramos Melo e Marcelo Alencar Quessada
 
 ## 1. Objetivo
 
@@ -79,7 +79,17 @@ As chaves estrangeiras compostas e os mecanismos de autorização deverão imped
 
 Também consideramos a utilização de restrições de unicidade e validação para preservar a integridade dos registros.
 
-## 6. Histórico de versões
+## 6. Fluxogramas e caso de uso
+
+**Responsável:** Marcelo Alencar Quessada
+
+Elaboramos quatro fluxogramas para representar os principais processos do Vértice, contemplando o gerenciamento de contatos, oportunidades comerciais, atendimento aos clientes e automações com inteligência artificial.
+
+Também documentamos o caso de uso de cadastro de oportunidade comercial, representando as etapas necessárias para registrar uma negociação no sistema.
+
+- [Fluxogramas e caso de uso](fluxogramas-caso-de-uso-v0.1.pdf)
+
+## 7. Histórico de versões
 
 | Versão | Data | Descrição |
 
@@ -87,7 +97,7 @@ Também consideramos a utilização de restrições de unicidade e validação p
 
 A modelagem representa a estrutura proposta para o banco de dados, podendo sofrer ajustes conforme a revisão dos requisitos e a implementação do sistema.
 
-## 7. Arquivos e referências
+## 8. Arquivos e referências
 
 - [Diagrama editável](der-v0.1.drawio)
 - [Diagrama lógico](der-v0.1.png)
