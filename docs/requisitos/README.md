@@ -13,14 +13,14 @@ Após a revisão do escopo, complementamos a documentação com os requisitos re
 ## 2. Histórico de versões
 
 | Versão | Descrição |
-
+| --- | --- |
 | 0.1 | Levantamento inicial dos requisitos, regras de negócio, rastreabilidade e riscos de segurança. |
 | 0.2 | Adequação dos requisitos ao escopo do Vértice, detalhamento das permissões, definição de critérios mensuráveis e atualização da rastreabilidade e dos riscos de segurança. |
 
 ## 3. Evolução dos requisitos
 
 | Artefato | Versão 0.1 | Versão 0.2 |
-
+| --- | --- | --- |
 | Perfis de usuários | 3 | 3 |
 | Regras de negócio | 10 | 14 |
 | Requisitos funcionais | 22 | 32 |

@@ -1,0 +1,12 @@
+*.log
+.env
+.env.*
+!.env.example
+/auth.json
+/vendor
+/storage/*.key
+/public/storage
+/.postgres
+/.idea
+/.vscode
+.phpunit.result.cache

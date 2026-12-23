@@ -19,7 +19,7 @@ O principal objetivo do Vértice é facilitar a gestão do relacionamento com cl
 
 Além das funcionalidades tradicionais de um CRM, buscamos explorar a utilização da inteligência artificial como uma ferramenta de apoio à análise de dados, permitindo identificar informações relevantes que poderiam passar despercebidas durante uma análise manual.
 
-Pretendemos desenvolver uma solução que não apenas armazene informações, mas que também ajude os usuários a compreender e utilizar esses dados de maneira estratégica para compreender melhor o próprio negócio e identificar oportunidades de melhoria.
+Pretendemos desenvolver uma solução que armazene informações e ajude os usuários a interpretar esses dados para compreender melhor o próprio negócio e identificar oportunidades de melhoria.
 
 ## 3. Problemas identificados
 
@@ -34,19 +34,31 @@ A concepção do Vértice parte da identificação inicial dos seguintes problem
 - Dificuldade de identificar padrões e oportunidades a partir dos dados disponíveis.
 - Dependência de análises manuais que demandam tempo dos gestores.
 
-Esses problemas levantamos de acordo com hipóteses iniciais e pesquisa com empresários que seriam possíveis usuários do Vértice.
+Levantamos esses problemas a partir de hipóteses iniciais e da pesquisa com empresários que poderiam utilizar o Vértice.
 
 ## 4. Público-alvo
 
 O público-alvo do Vértice será composto principalmente por pequenas e médias empresas, gestores, empresários, prestadores de serviços e profissionais de áreas comerciais que necessitem organizar informações sobre clientes e utilizar esses dados para melhorar seus processos de relacionamento.
 
-Inicialmente, consideramos dois perfis principais de utilização:
+### Perfis atuais
+
+Conforme os [requisitos 0.2](../requisitos/requisitos-v0.2.docx), cada usuário atua na empresa à qual está vinculado. Os três perfis podem cadastrar e atualizar contatos, acompanhar oportunidades, movimentá-las e encerrá-las.
+
+- **Administrador** gerencia também os usuários, os perfis e as configurações da empresa.
+- **Gerente** supervisiona os processos comerciais e acompanha os resultados da equipe.
+- **Operador** executa as atividades comerciais e de relacionamento com os clientes.
+
+Somente o Administrador e o Gerente podem enviar, mapear, revisar e confirmar importações e consultar seu histórico.
+
+### Histórico da definição inicial
+
+O escopo inicial descrevia os dois perfis abaixo. A revisão 0.2 separou as atribuições administrativas das gerenciais e retirou a importação das atribuições do Operador.
 
 **Gestor:** responsável pelo acompanhamento dos indicadores, análise das informações, gerenciamento dos usuários e tomada de decisões.
 
 **Operador comercial:** responsável pelo gerenciamento dos clientes, registro de interações, acompanhamento de oportunidades e importação de informações.
 
-Os perfis e suas respectivas permissões foram detalhados durante o levantamento dos requisitos do sistema.
+Essa descrição registra a definição anterior à revisão das permissões.
 
 ## 5. Funcionalidades contempladas
 
@@ -87,6 +99,8 @@ Funcionalidades:
 - Associação de oportunidades aos clientes.
 - Organização das etapas do funil.
 - Movimentação de oportunidades entre etapas.
+- Registro da etapa anterior, da nova etapa, do usuário e da data de cada movimentação.
+- Encerramento com data e resultado, exigindo o valor efetivo na venda ganha e o motivo na perda.
 - Acompanhamento de negociações.
 - Identificação de oportunidades ganhas, perdidas ou em andamento.
 
@@ -178,7 +192,7 @@ O projeto anterior será mantido como referência técnica. Componentes relacion
 
 ### PFC I
 
-Nesta etapa, o foco está na concepção e especificação do projeto, contemplando:
+No PFC I, o trabalho de concepção e especificação abrangeu as seguintes atividades.
 
 - Definição e delimitação do escopo.
 - Identificação do público-alvo e dos problemas.
@@ -189,19 +203,30 @@ Nesta etapa, o foco está na concepção e especificação do projeto, contempla
 - Pesquisa das tecnologias.
 - Definição inicial da arquitetura.
 - Planejamento da qualidade e segurança.
-- Experimentações técnicas iniciais, quando viáveis.
+
+Além da especificação, o PFC I inclui uma implementação inicial do backend em PHP, Laravel e PostgreSQL. A [API REST](../../backend/api.md) disponibiliza os seguintes recursos em ambiente local.
+
+- Login, identificação do usuário autenticado e logout, com controle de acesso por empresa e perfil.
+- Cadastro, listagem, consulta e atualização de clientes.
+- Cadastro e consulta de oportunidades, listagem das etapas do funil e movimentação com registro do histórico.
+- Encerramento de oportunidades com data e resultado. O ganho exige o valor de fechamento e a perda exige o motivo.
+- Prova de conceito de importação de contatos por CSV, com prévia e confirmação pelo mesmo Administrador ou Gerente.
+
+A importação aceita arquivos de até 1 MiB com no máximo 100 contatos e cabeçalho fixo `name,type,email`. Qualquer pendência impede a gravação do lote de contatos. Ainda podem ocorrer duplicidades quando um cadastro e uma importação usam o mesmo e-mail simultaneamente.
+
+O frontend permanece na etapa de prototipação no Figma. A implementação da API está disponível para validação manual. As verificações técnicas realizadas durante o desenvolvimento não comprovam a conformidade funcional com os requisitos.
 
 ### PFC II
 
-Na próxima etapa, o objetivo será evoluir a proposta para uma solução funcional, contemplando:
+Para o PFC II, prevemos as seguintes atividades.
 
-- Implementação do núcleo do CRM.
-- Desenvolvimento do funil comercial.
-- Implementação da importação e organização de dados.
+- Implementação do frontend em React e TypeScript e integração com a API REST.
+- Ampliação do CRM e do funil comercial a partir dos requisitos e dos resultados da validação manual.
+- Evolução da importação para incluir mapeamento de campos, tratamento de pendências e histórico, além da revisão do controle de duplicidades em operações concorrentes.
 - Desenvolvimento dos indicadores comerciais.
 - Integração dos mecanismos de inteligência artificial.
-- Implementação dos controles de segurança.
-- Execução dos testes e validação das funcionalidades.
+- Ampliação dos controles de segurança e de acesso.
+- Continuidade dos testes e da validação das funcionalidades.
 - Avaliação dos resultados obtidos.
 
 ## 10. Diagrama de escopo

@@ -132,7 +132,7 @@ Pretendemos avaliar o reaproveitamento dos componentes visuais genéricos e reor
 ## 5. Direcionamento dos componentes
 
 | Componente | Direcionamento | Justificativa |
-
+| --- | --- | --- |
 | Autenticação | Adaptar | Possui mecanismos de acesso e gerenciamento de sessões. |
 | Usuários | Adaptar | Necessita remover relacionamentos operacionais. |
 | Empresas | Adaptar | Necessita generalização e revisão do isolamento dos dados. |

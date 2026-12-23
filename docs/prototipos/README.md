@@ -13,7 +13,7 @@ Durante a prototipação, buscamos manter as telas de acordo com a proposta de u
 ## Histórico de versões
 
 | Versão | Data registrada no PDF | Alterações |
-
+| --- | --- | --- |
 | 0.1 | 17/12/2026 | Elaboração das interfaces iniciais de acesso, dashboard, contatos, conversas, oportunidades, atividades e configurações. |
 | 0.2 | 18/12/2026 | Inclusão das telas de relatórios e automações com inteligência artificial. |
 | 0.3 | 18/12/2026 | Ampliação dos fluxos de navegação, formulários, recuperação de senha, configurações, perfil e mensagens de confirmação. |

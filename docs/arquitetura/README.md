@@ -8,9 +8,11 @@
 
 Definimos uma arquitetura de monólito modular para o Vértice, considerando a separação das responsabilidades do sistema e a possibilidade de evolução incremental dos módulos.
 
-A estrutura possui um frontend desenvolvido com React e TypeScript, um backend em PHP com Laravel e um banco de dados PostgreSQL. A comunicação entre frontend e backend será realizada por meio de uma API REST.
+No PFC I, o backend em PHP e Laravel utiliza PostgreSQL e disponibiliza uma [API REST](../../backend/api.md) para uso local. O frontend permanece na etapa de prototipação no Figma. Para o PFC II, prevemos a implementação das interfaces em React e TypeScript e sua integração com a API.
 
 ## 2. Diagrama de arquitetura
+
+O diagrama representa a arquitetura proposta para o sistema, incluindo componentes previstos para o PFC II.
 
 ![Arquitetura do Vértice](arquitetura-v0.1.png)
 
@@ -18,7 +20,7 @@ A estrutura possui um frontend desenvolvido com React e TypeScript, um backend e
 
 ### Camada de apresentação
 
-Responsável pelas interfaces utilizadas pelos usuários, incluindo formulários, navegação, acompanhamento comercial e visualização dos indicadores.
+Os [protótipos](../prototipos/README.md) representam os formulários, a navegação, o acompanhamento comercial e a visualização dos indicadores.
 
 ### Camada de aplicação
 
@@ -34,7 +36,7 @@ Responsável pela comunicação com o banco de dados, utilizando o Eloquent ORM 
 
 ## 4. Importação de dados
 
-Os arquivos CSV serão enviados pelo frontend e processados pelo backend, que realizará o mapeamento, a validação e a normalização das informações antes de seu armazenamento.
+A prova de conceito recebe o CSV pela API, com campos fixos. O backend valida os dados, armazena a prévia e verifica novamente os e-mails antes de gravar os contatos. O envio pela interface e o mapeamento de colunas pelo usuário estão previstos para o PFC II.
 
 ## 5. Integração com inteligência artificial
 
@@ -46,14 +48,14 @@ Operações que demandem maior tempo de processamento poderão utilizar os mecan
 
 ## 6. Segurança
 
-Os mecanismos de autenticação, autorização e isolamento das informações serão considerados em todas as operações.
+A API utiliza tokens do Laravel Sanctum. Nas rotas protegidas, o backend verifica a conta, a empresa e o perfil do usuário. As consultas e alterações ficam restritas à empresa vinculada à conta.
 
 As credenciais dos serviços externos permanecerão no backend, e as análises realizadas pela inteligência artificial deverão utilizar somente as informações necessárias ao contexto da solicitação.
 
 ## 7. Histórico de versões
 
 | Versão | Data | Descrição |
-
+| --- | --- | --- |
 | 0.1 | 22/12/2026 | Definição inicial da arquitetura, camadas, módulos e integrações. |
 
 ## 8. Referências
@@ -63,4 +65,4 @@ As credenciais dos serviços externos permanecerão no backend, e as análises r
 - [Modelagem de dados](../modelagem/README.md)
 - [Definição do escopo](../escopo/escopo.md)
 
-A arquitetura proposta será utilizada como referência durante a implementação e será evoluida conforme os resultados das experimentações técnicas.
+A arquitetura poderá ser ajustada conforme os resultados das experimentações técnicas.

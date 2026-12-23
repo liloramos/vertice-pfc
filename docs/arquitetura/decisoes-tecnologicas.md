@@ -13,7 +13,7 @@ Buscamos estabelecer uma estrutura que facilite o desenvolvimento incremental do
 ## 2. Análise das alternativas
 
 | Componente | Alternativas consideradas | Tecnologia proposta |
-
+| --- | --- | --- |
 | Frontend | React, Vue.js e Angular | React com TypeScript |
 | Backend | Laravel, Node.js e FastAPI | PHP com Laravel |
 | Banco de dados | PostgreSQL, MySQL e MongoDB | PostgreSQL |

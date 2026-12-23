@@ -15,7 +15,7 @@ Ao longo dessa etapa, produzimos diferentes versões dos protótipos no Figma, a
 fluxos feitos no figma:
 
 | Identificação | Fluxo | Resultado da revisão visual |
-
+| --- | --- | --- |
 | CT-01 | Navegação entre telas | As principais interfaces e opções do menu estão representadas. |
 | CT-02 | Recuperação de senha | O formulário de recuperação e a mensagem de confirmação estão representados. |
 | CT-03 | Cadastro de contato | O formulário de cadastro e a mensagem de confirmação estão representados. |
