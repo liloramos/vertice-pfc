@@ -51,8 +51,8 @@ Utilizamos o Figma para os protótipos, o Draw.io para os diagramas, o Postman e
 - [Histórico do desenvolvimento](docs/relatorios/historico-desenvolvimento.md)
 - [Cronograma](docs/relatorios/cronograma.md)
 - [Registro de acompanhamento](docs/versoes-diarias/)
-- [Documento de especificação do PFC I](docs/especificacao/Vertice_Especificacao_PFC_I_Revisada.pdf)
-- [Documento de especificação editável](docs/especificacao/Vertice_Especificacao_PFC_I_Revisada.docx)
+- [Documento de especificação do PFC I](docs/especificacao/Vertice%20PFC1%20pos%20banca.pdf)
+- [Documento de especificação editável](docs/especificacao/Vertice%20PFC1%20pos%20banca.docx)
 
 ## Testes
 
